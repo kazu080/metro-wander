@@ -171,6 +171,10 @@ async function dispatch(type, fields = {}) {
 }
 async function openSharing() {
   $('share-error').hidden=true;
+  if(store?.mode !== 'remote' && setupConfig && location.protocol !== 'file:') {
+    try { await connectRemote(null,cleanConfig(setupConfig)); }
+    catch(e) { toast(friendlyError(e)); return; }
+  }
   const active=store?.mode==='remote';$('share-active').hidden=!active;$('share-setup').hidden=active;
   if(active)$('share-url').value=store.shareUrl();
   else if(setupConfig)$('firebase-input').value=JSON.stringify(setupConfig,null,2);

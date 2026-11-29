@@ -92,7 +92,17 @@
   </dialog>
   <dialog id="confirm-dialog" class="sheet compact"><div class="sheet-heading"><h2 id="confirm-title"></h2></div><p id="confirm-message"></p><div class="confirm-actions"><button class="button secondary" id="confirm-cancel">やめる</button><button class="button primary" id="confirm-ok">実行する</button></div></dialog>
   <dialog id="about-dialog" class="sheet compact"><div class="sheet-heading"><h2>データ・使い方</h2><button data-close class="icon-button" aria-label="閉じる">✕</button></div><p>東京メトロ全9路線、駅名の重複をまとめた144駅から均等に抽選します。スタート駅・現在地・抽選済みの駅は除外します。乗換や立ち寄りだけの駅は除外しません。</p><p>現在地を変えても履歴と目的地を引き継ぎ、ルートを計算し直します。「見送る」でも抽選済みの駅は履歴に残ります。</p><p>駅名・番号・所在地は<a href="https://www.tokyometro.jp/station/index.html" target="_blank" rel="noopener noreferrer">東京メトロ公式情報</a>を基に作成。確認日：2026年11月29日。</p><p>各駅停車の経路と所要時間の概算です。実際の最速列車・発着時刻を示すものではありません。</p><p class="small muted">東京地下鉄株式会社が提供するサービスではありません。</p><a class="button secondary" href="./docs/setup.html" target="_blank" rel="noopener noreferrer">公開・共有の設定手順</a></dialog>
-  <script type="module">const firebaseConfig = null;
+  <script type="module">// Firebase Console > Project settings > Your apps > Web app.
+// Optional: paste the PUBLIC web configuration here, or paste it in the app's sharing setup.
+// Never put service-account keys or Firebase Admin credentials in this file.
+const firebaseConfig = {
+  apiKey: 'AIzaSyAGYhyeqCivOWVrI3_GgTBLUiVSEMpvLkA',
+  authDomain: 'metro-wander.firebaseapp.com',
+  databaseURL: 'https://metro-wander-default-rtdb.asia-southeast1.firebasedatabase.app',
+  projectId: 'metro-wander',
+  appId: '1:681732939376:web:739cd57ed7673efbe29eb5'
+};
+
 // Station order and numbering: Tokyo Metro's nine official line pages, verified 2026-11-29.
 // Minutes below are deliberately approximate local-train planning weights, NOT timetable data.
 const LINES = {
@@ -635,6 +645,10 @@ async function dispatch(type, fields = {}) {
 }
 async function openSharing() {
   $('share-error').hidden=true;
+  if(store?.mode !== 'remote' && setupConfig && location.protocol !== 'file:') {
+    try { await connectRemote(null,cleanConfig(setupConfig)); }
+    catch(e) { toast(friendlyError(e)); return; }
+  }
   const active=store?.mode==='remote';$('share-active').hidden=!active;$('share-setup').hidden=active;
   if(active)$('share-url').value=store.shareUrl();
   else if(setupConfig)$('firebase-input').value=JSON.stringify(setupConfig,null,2);
