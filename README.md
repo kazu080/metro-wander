@@ -4,7 +4,15 @@
 
 ## まず使う
 
-公開・Firebaseの設定は **[docs/setup.html](docs/setup.html)** に画面ごとの手順があります。GitHub Pagesにはビルド不要で公開できます。
+**公開URL：https://kazu080.github.io/metro-wander/**
+
+公開版はFirebaseの無料Sparkプロジェクトへ接続済みです。通常の利用でFirebaseの設定は不要です。
+
+1. 公開URLを開き、スタート駅を選ぶ。
+2. 「友達と共有」を押し、作成された共同編集URLをコピーする。
+3. 同じURLを友達に送る。全員が抽選・到着・現在地変更・リセットを操作できる。
+
+自分で別の環境へ複製する場合の設定は **[docs/setup.html](docs/setup.html)** に画面ごとの手順があります。GitHub Pagesにはビルド不要で公開できます。
 
 1. このフォルダの中身をGitHubの公開リポジトリにアップロード。
 2. Settings → Pages → Deploy from a branch → main / (root)。
@@ -13,7 +21,7 @@
 5. アプリの「友達と共有」でFirebaseのWebアプリ設定を貼り付け、共有ルームを作成。
 6. 「共同編集URL」を友達に送る。
 
-Webアプリ設定は公開用のFirebase接続情報です。秘密鍵・サービスアカウント・Admin SDKは不要です。既定の `firebase-config.js` は `null` で、共有設定前は1台用として動きます。Firebase未設定で他端末の共有が動くように装うことはありません。
+Webアプリ設定は公開用のFirebase接続情報です。秘密鍵・サービスアカウント・Admin SDKは不要です。`firebase-config.js` に公開版の接続設定があります。自分用の独立環境を作るときは自分のプロジェクトの設定へ置き換えます。`null` にすると共有未設定の1台用として動きます。
 
 ## 動作
 
