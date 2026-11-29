@@ -1,7 +1,7 @@
 import { createNetwork, findRoute, LINES } from './network.mjs';
 import { initialState, eligibleStations, getHistory, uniformIndex, randomHex } from './game.mjs';
 import { LocalStore, RemoteStore, readInvitation, rememberedRoom, forgetRoom, friendlyError, parseConfig, cleanConfig, readStorage, saveStorage } from './sync.mjs';
-import { firebaseConfig } from '../firebase-config.js';
+import { firebaseConfig } from '../firebase-config.js?v=20261129-2';
 
 const $ = id => document.getElementById(id);
 const esc = text => String(text ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[c]);
