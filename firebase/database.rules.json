@@ -1,0 +1,88 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$roomId": {
+        ".read": "auth != null && data.child('members').child(auth.uid).val() === data.child('inviteKey').val()",
+        ".write": "auth != null && !data.exists() && newData.child('creatorUid').val() === auth.uid && newData.child('members').child(auth.uid).val() === newData.child('inviteKey').val()",
+        ".validate": "$roomId.matches(/^[a-f0-9]{32}$/) && newData.hasChildren(['creatorUid','inviteKey','createdAt','members','state'])",
+        "creatorUid": {
+          ".validate": "newData.isString() && ((!data.exists() && newData.val() === auth.uid) || (data.exists() && newData.val() === data.val()))"
+        },
+        "inviteKey": {
+          ".validate": "newData.isString() && newData.val().matches(/^[a-f0-9]{48}$/) && (!data.exists() || newData.val() === data.val())"
+        },
+        "createdAt": {
+          ".validate": "newData.isNumber() && ((!data.exists() && newData.val() === now) || (data.exists() && newData.val() === data.val()))"
+        },
+        "members": {
+          "$uid": {
+            ".write": "auth != null && auth.uid === $uid && newData.isString() && newData.val() === root.child('rooms').child($roomId).child('inviteKey').val()",
+            ".validate": "newData.isString() && newData.val() === newData.parent().parent().child('inviteKey').val()"
+          }
+        },
+        "state": {
+          ".write": "auth != null && root.child('rooms').child($roomId).child('members').child(auth.uid).val() === root.child('rooms').child($roomId).child('inviteKey').val() && newData.exists()",
+          ".validate": "newData.hasChildren(['schema','dataset','gameId','revision','start','current','destination','historyCount','lastAction','lastEventId']) && (!data.exists() || newData.child('revision').val() === data.child('revision').val() + 1)",
+          "schema": {
+            ".validate": "newData.val() === 1"
+          },
+          "dataset": {
+            ".validate": "newData.val() === '2026-11-29'"
+          },
+          "gameId": {
+            ".validate": "newData.isString() && newData.val().matches(/^[a-f0-9]{24}$/)"
+          },
+          "revision": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0"
+          },
+          "start": {
+            ".validate": "newData.isString() && newData.val().matches(/^(aoyama-itchome|akasaka|akasaka-mitsuke|akabane-iwabuchi|akihabara|asakusa|azabu-juban|ayase|awajicho|iidabashi|ikebukuro|ichigaya|inaricho|iriya|ueno|ueno-hirokoji|urayasu|edogawabashi|ebisu|oji|oji-kamiya|otemachi|ogikubo|oshiage|ochiai|ochanomizu|omote-sando|kagurazaka|kasai|kasumigaseki|kanamecho|kamiyacho|kayabacho|kanda|gaiemmae|kita-ayase|kita-sando|kita-senju|kiba|kyobashi|kiyosumi-shirakawa|kinshicho|gyotoku|ginza|ginza-itchome|kudanshita|kojimachi|korakuen|kotake-mukaihara|kokkai-gijidomae|kodemmacho|komagome|gokokuji|sakuradamon|shibuya|shimo|shirokane-takanawa|shirokanedai|shin-otsuka|shin-ochanomizu|shin-kiba|shin-koenji|shinjuku|shinjuku-gyoemmae|shinjuku-sanchome|shintomicho|shin-nakano|shimbashi|jimbocho|suitengumae|suehirocho|sumiyoshi|senkawa|sendagi|zoshigaya|takadanobaba|takebashi|tatsumi|tameike-sanno|tawaramachi|chikatetsu-akatsuka|chikatetsu-narimasu|tsukishima|tsukiji|tokyo|todaimae|toyocho|toyosu|toranomon|toranomon-hills|naka-okachimachi|nakano|nakano-sakaue|nakano-shimbashi|nakano-fujimicho|naka-meguro|nagatacho|nishi-kasai|nishigahara|nishi-shinjuku|nishi-nippori|nishi-funabashi|nishi-waseda|nijubashimae|nihombashi|ningyocho|nezu|nogizaka|hatchobori|hanzomon|baraki-nakayama|hikawadai|higashi-ikebukuro|higashi-ginza|higashi-koenji|higashi-shinjuku|hibiya|hiro-o|heiwadai|honancho|hon-komagome|hongo-sanchome|machiya|mitsukoshimae|minami-asagaya|minami-gyotoku|minami-sunamachi|minami-senju|minowa|myogadani|myoden|meiji-jingumae|meguro|monzen-nakacho|yurakucho|yushima|yotsuya|yotsuya-sanchome|yoyogi-uehara|yoyogi-koen|roppongi|roppongi-itchome|wakoshi|waseda|)$/)"
+          },
+          "current": {
+            ".validate": "newData.isString() && newData.val().matches(/^(aoyama-itchome|akasaka|akasaka-mitsuke|akabane-iwabuchi|akihabara|asakusa|azabu-juban|ayase|awajicho|iidabashi|ikebukuro|ichigaya|inaricho|iriya|ueno|ueno-hirokoji|urayasu|edogawabashi|ebisu|oji|oji-kamiya|otemachi|ogikubo|oshiage|ochiai|ochanomizu|omote-sando|kagurazaka|kasai|kasumigaseki|kanamecho|kamiyacho|kayabacho|kanda|gaiemmae|kita-ayase|kita-sando|kita-senju|kiba|kyobashi|kiyosumi-shirakawa|kinshicho|gyotoku|ginza|ginza-itchome|kudanshita|kojimachi|korakuen|kotake-mukaihara|kokkai-gijidomae|kodemmacho|komagome|gokokuji|sakuradamon|shibuya|shimo|shirokane-takanawa|shirokanedai|shin-otsuka|shin-ochanomizu|shin-kiba|shin-koenji|shinjuku|shinjuku-gyoemmae|shinjuku-sanchome|shintomicho|shin-nakano|shimbashi|jimbocho|suitengumae|suehirocho|sumiyoshi|senkawa|sendagi|zoshigaya|takadanobaba|takebashi|tatsumi|tameike-sanno|tawaramachi|chikatetsu-akatsuka|chikatetsu-narimasu|tsukishima|tsukiji|tokyo|todaimae|toyocho|toyosu|toranomon|toranomon-hills|naka-okachimachi|nakano|nakano-sakaue|nakano-shimbashi|nakano-fujimicho|naka-meguro|nagatacho|nishi-kasai|nishigahara|nishi-shinjuku|nishi-nippori|nishi-funabashi|nishi-waseda|nijubashimae|nihombashi|ningyocho|nezu|nogizaka|hatchobori|hanzomon|baraki-nakayama|hikawadai|higashi-ikebukuro|higashi-ginza|higashi-koenji|higashi-shinjuku|hibiya|hiro-o|heiwadai|honancho|hon-komagome|hongo-sanchome|machiya|mitsukoshimae|minami-asagaya|minami-gyotoku|minami-sunamachi|minami-senju|minowa|myogadani|myoden|meiji-jingumae|meguro|monzen-nakacho|yurakucho|yushima|yotsuya|yotsuya-sanchome|yoyogi-uehara|yoyogi-koen|roppongi|roppongi-itchome|wakoshi|waseda|)$/)"
+          },
+          "destination": {
+            ".validate": "newData.isString() && newData.val().matches(/^(aoyama-itchome|akasaka|akasaka-mitsuke|akabane-iwabuchi|akihabara|asakusa|azabu-juban|ayase|awajicho|iidabashi|ikebukuro|ichigaya|inaricho|iriya|ueno|ueno-hirokoji|urayasu|edogawabashi|ebisu|oji|oji-kamiya|otemachi|ogikubo|oshiage|ochiai|ochanomizu|omote-sando|kagurazaka|kasai|kasumigaseki|kanamecho|kamiyacho|kayabacho|kanda|gaiemmae|kita-ayase|kita-sando|kita-senju|kiba|kyobashi|kiyosumi-shirakawa|kinshicho|gyotoku|ginza|ginza-itchome|kudanshita|kojimachi|korakuen|kotake-mukaihara|kokkai-gijidomae|kodemmacho|komagome|gokokuji|sakuradamon|shibuya|shimo|shirokane-takanawa|shirokanedai|shin-otsuka|shin-ochanomizu|shin-kiba|shin-koenji|shinjuku|shinjuku-gyoemmae|shinjuku-sanchome|shintomicho|shin-nakano|shimbashi|jimbocho|suitengumae|suehirocho|sumiyoshi|senkawa|sendagi|zoshigaya|takadanobaba|takebashi|tatsumi|tameike-sanno|tawaramachi|chikatetsu-akatsuka|chikatetsu-narimasu|tsukishima|tsukiji|tokyo|todaimae|toyocho|toyosu|toranomon|toranomon-hills|naka-okachimachi|nakano|nakano-sakaue|nakano-shimbashi|nakano-fujimicho|naka-meguro|nagatacho|nishi-kasai|nishigahara|nishi-shinjuku|nishi-nippori|nishi-funabashi|nishi-waseda|nijubashimae|nihombashi|ningyocho|nezu|nogizaka|hatchobori|hanzomon|baraki-nakayama|hikawadai|higashi-ikebukuro|higashi-ginza|higashi-koenji|higashi-shinjuku|hibiya|hiro-o|heiwadai|honancho|hon-komagome|hongo-sanchome|machiya|mitsukoshimae|minami-asagaya|minami-gyotoku|minami-sunamachi|minami-senju|minowa|myogadani|myoden|meiji-jingumae|meguro|monzen-nakacho|yurakucho|yushima|yotsuya|yotsuya-sanchome|yoyogi-uehara|yoyogi-koen|roppongi|roppongi-itchome|wakoshi|waseda|)$/)"
+          },
+          "historyCount": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 143 && newData.val() % 1 === 0"
+          },
+          "lastAction": {
+            ".validate": "newData.isString() && newData.val().matches(/^(start|draw|arrive|move|skip|reset)$/)"
+          },
+          "lastEventId": {
+            ".validate": "newData.isString() && newData.val().matches(/^[a-f0-9]{24}$/)"
+          },
+          "history": {
+            "$seq": {
+              ".validate": "$seq.matches(/^[0-9]{3}$/) && newData.hasChildren(['stationId','fromId','status','eventId'])",
+              "stationId": {
+                ".validate": "newData.isString() && newData.val().matches(/^(aoyama-itchome|akasaka|akasaka-mitsuke|akabane-iwabuchi|akihabara|asakusa|azabu-juban|ayase|awajicho|iidabashi|ikebukuro|ichigaya|inaricho|iriya|ueno|ueno-hirokoji|urayasu|edogawabashi|ebisu|oji|oji-kamiya|otemachi|ogikubo|oshiage|ochiai|ochanomizu|omote-sando|kagurazaka|kasai|kasumigaseki|kanamecho|kamiyacho|kayabacho|kanda|gaiemmae|kita-ayase|kita-sando|kita-senju|kiba|kyobashi|kiyosumi-shirakawa|kinshicho|gyotoku|ginza|ginza-itchome|kudanshita|kojimachi|korakuen|kotake-mukaihara|kokkai-gijidomae|kodemmacho|komagome|gokokuji|sakuradamon|shibuya|shimo|shirokane-takanawa|shirokanedai|shin-otsuka|shin-ochanomizu|shin-kiba|shin-koenji|shinjuku|shinjuku-gyoemmae|shinjuku-sanchome|shintomicho|shin-nakano|shimbashi|jimbocho|suitengumae|suehirocho|sumiyoshi|senkawa|sendagi|zoshigaya|takadanobaba|takebashi|tatsumi|tameike-sanno|tawaramachi|chikatetsu-akatsuka|chikatetsu-narimasu|tsukishima|tsukiji|tokyo|todaimae|toyocho|toyosu|toranomon|toranomon-hills|naka-okachimachi|nakano|nakano-sakaue|nakano-shimbashi|nakano-fujimicho|naka-meguro|nagatacho|nishi-kasai|nishigahara|nishi-shinjuku|nishi-nippori|nishi-funabashi|nishi-waseda|nijubashimae|nihombashi|ningyocho|nezu|nogizaka|hatchobori|hanzomon|baraki-nakayama|hikawadai|higashi-ikebukuro|higashi-ginza|higashi-koenji|higashi-shinjuku|hibiya|hiro-o|heiwadai|honancho|hon-komagome|hongo-sanchome|machiya|mitsukoshimae|minami-asagaya|minami-gyotoku|minami-sunamachi|minami-senju|minowa|myogadani|myoden|meiji-jingumae|meguro|monzen-nakacho|yurakucho|yushima|yotsuya|yotsuya-sanchome|yoyogi-uehara|yoyogi-koen|roppongi|roppongi-itchome|wakoshi|waseda)$/)"
+              },
+              "fromId": {
+                ".validate": "newData.isString() && newData.val().matches(/^(aoyama-itchome|akasaka|akasaka-mitsuke|akabane-iwabuchi|akihabara|asakusa|azabu-juban|ayase|awajicho|iidabashi|ikebukuro|ichigaya|inaricho|iriya|ueno|ueno-hirokoji|urayasu|edogawabashi|ebisu|oji|oji-kamiya|otemachi|ogikubo|oshiage|ochiai|ochanomizu|omote-sando|kagurazaka|kasai|kasumigaseki|kanamecho|kamiyacho|kayabacho|kanda|gaiemmae|kita-ayase|kita-sando|kita-senju|kiba|kyobashi|kiyosumi-shirakawa|kinshicho|gyotoku|ginza|ginza-itchome|kudanshita|kojimachi|korakuen|kotake-mukaihara|kokkai-gijidomae|kodemmacho|komagome|gokokuji|sakuradamon|shibuya|shimo|shirokane-takanawa|shirokanedai|shin-otsuka|shin-ochanomizu|shin-kiba|shin-koenji|shinjuku|shinjuku-gyoemmae|shinjuku-sanchome|shintomicho|shin-nakano|shimbashi|jimbocho|suitengumae|suehirocho|sumiyoshi|senkawa|sendagi|zoshigaya|takadanobaba|takebashi|tatsumi|tameike-sanno|tawaramachi|chikatetsu-akatsuka|chikatetsu-narimasu|tsukishima|tsukiji|tokyo|todaimae|toyocho|toyosu|toranomon|toranomon-hills|naka-okachimachi|nakano|nakano-sakaue|nakano-shimbashi|nakano-fujimicho|naka-meguro|nagatacho|nishi-kasai|nishigahara|nishi-shinjuku|nishi-nippori|nishi-funabashi|nishi-waseda|nijubashimae|nihombashi|ningyocho|nezu|nogizaka|hatchobori|hanzomon|baraki-nakayama|hikawadai|higashi-ikebukuro|higashi-ginza|higashi-koenji|higashi-shinjuku|hibiya|hiro-o|heiwadai|honancho|hon-komagome|hongo-sanchome|machiya|mitsukoshimae|minami-asagaya|minami-gyotoku|minami-sunamachi|minami-senju|minowa|myogadani|myoden|meiji-jingumae|meguro|monzen-nakacho|yurakucho|yushima|yotsuya|yotsuya-sanchome|yoyogi-uehara|yoyogi-koen|roppongi|roppongi-itchome|wakoshi|waseda)$/)"
+              },
+              "status": {
+                ".validate": "newData.isString() && newData.val().matches(/^(drawn|arrived|skipped)$/)"
+              },
+              "eventId": {
+                ".validate": "newData.isString() && newData.val().matches(/^[a-f0-9]{24}$/)"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          },
+          "$other": {
+            ".validate": false
+          }
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    }
+  }
+}

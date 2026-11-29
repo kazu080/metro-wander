@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="次の駅は、運まかせ。東京メトロ144駅から抽選する、友達と使える駅巡りゲーム。">
+  <title>メトロさんぽ · 次の駅は、運まかせ。</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="line-ribbon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="header shell">
+    <a href="./" class="brand" aria-label="メトロさんぽ ホーム"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 6v13a7 7 0 0 0 7 7h9M8 12h12a5 5 0 0 1 0 10h-5"/><circle cx="8" cy="6" r="3"/><circle cx="24" cy="26" r="3"/></svg></span><span><small>METRO WANDER</small><strong>メトロさんぽ</strong></span></a>
+    <button class="icon-button" id="menu-button" aria-label="設定を開く"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </header>
+  <main class="shell">
+    <div id="load-error" class="notice" hidden></div>
+    <div id="app" hidden>
+      <div class="session-bar"><span id="connection" class="connection">この端末に保存</span><button id="share-button" class="text-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-4 4 4-4 4 4M5 13v7h14v-7"/></svg><span id="share-label">友達と共有</span></button></div>
+      <div id="connection-notice" class="notice" hidden></div>
+      <section class="current-card" aria-labelledby="current-label">
+        <div><p class="eyebrow" id="current-label">CURRENT STATION <span>現在地</span></p><h1 id="current-name">どこから出かける？</h1><div id="current-lines" class="station-numbers"></div></div>
+        <button id="change-button" class="change-button" hidden>変更</button>
+      </section>
+      <section id="start-section" class="start-section">
+        <p class="intro">次の駅は、運まかせ。</p><p class="muted">東京メトロの144駅から、<br>まだ出会っていない街へ。</p>
+        <button id="start-button" class="button primary">スタート駅を選ぶ</button>
+        <div class="mini-lines" aria-label="東京メトロ全9路線" id="line-legend"></div>
+      </section>
+      <div id="game-section" hidden>
+        <div class="section-caption"><span id="next-caption">NEXT DESTINATION</span><span id="candidate-count"></span></div>
+        <section class="destination-card" id="destination-card" aria-labelledby="destination-name">
+          <div id="empty-destination"><span class="mystery" aria-hidden="true">?</span><h2>次は、どこへ？</h2><p class="muted">行き先をひと駅、選ぼう。</p></div>
+          <div id="destination-details" hidden>
+            <p class="eyebrow" id="destination-status">次の目的地</p>
+            <div id="destination-numbers" class="station-numbers large"></div>
+            <h2 id="destination-name"></h2><p id="destination-kana" class="destination-kana"></p>
+            <div id="destination-lines" class="line-pills"></div>
+            <p id="destination-address" class="address"></p>
+          </div>
+          <div class="draw-overlay" id="draw-overlay" hidden aria-hidden="true"><span class="eyebrow">次の街を探しています</span><strong id="draw-name">抽選中</strong><div class="draw-dots"><i></i><i></i><i></i></div></div>
+        </section>
+        <div class="main-action">
+          <button id="draw-button" class="button primary"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/></svg><span>次の駅を抽選</span></button>
+          <button id="arrive-button" class="button primary" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>目的地に到着</button>
+          <p id="action-note" class="action-note"></p>
+        </div>
+        <section id="route-section" class="route-section" hidden aria-labelledby="route-title">
+          <div class="section-heading"><h2 id="route-title">今回のルート</h2><span class="tag">東京メトロのみ</span></div>
+          <div id="route-summary" class="route-summary"></div>
+          <p class="estimate-label">各駅停車の概算 · 実際の時刻表ではありません</p>
+          <div id="route-error" class="notice" hidden></div><div id="route-steps" class="route-steps"></div>
+          <details class="route-note"><summary>所要時間について</summary><p>各駅間の走行時間の目安と徒歩乗換、乗車ごとに3分の仮の待ち時間を合計しています。快速・急行、列車の接続、運休・遅延、終電は反映しません。表示された方面へ向かい、降車駅に停車する各駅停車を利用してください。</p></details>
+          <button id="skip-button" class="text-button skip-button">今回の目的地を見送る</button>
+        </section>
+        <section class="history-section" aria-labelledby="history-title"><div class="section-heading"><h2 id="history-title">これまでの抽選</h2><span id="history-count" class="count"></span></div><ol id="history-list" class="history-list"></ol><p id="history-empty" class="muted">抽選した駅が、ここに並びます。</p></section>
+      </div>
+      <footer><p>次の街も、いい出会いを。</p><button class="text-button" id="about-button">データ・使い方</button><span>非公式の駅巡りゲーム</span></footer>
+    </div>
+    <noscript>このゲームを使うにはJavaScriptを有効にしてください。</noscript>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <span id="announcement" class="sr-only" aria-live="polite"></span>
+  <dialog id="station-dialog" class="sheet">
+    <div class="sheet-heading"><h2 id="station-dialog-title">スタート駅</h2><button data-close class="icon-button" aria-label="閉じる">✕</button></div>
+    <label for="station-search" class="sr-only">駅名・よみ・駅番号で検索</label><input id="station-search" type="search" placeholder="駅名・よみ・駅番号で検索" autocomplete="off" enterkeyhint="search">
+    <div class="filter-tabs" id="line-filters" role="group" aria-label="路線で絞り込む"></div>
+    <div id="station-results" class="station-results"></div>
+  </dialog>
+  <dialog id="share-dialog" class="sheet">
+    <div class="sheet-heading"><h2 id="share-dialog-title">友達といっしょに</h2><button data-close class="icon-button" aria-label="閉じる">✕</button></div>
+    <div id="share-active" hidden><p>このURLを開くと、全員が抽選・到着・現在地変更を操作できます。</p><label for="share-url">共同編集URL</label><textarea id="share-url" rows="3" readonly></textarea><button class="button primary" id="copy-share">共有URLをコピー</button><button class="button secondary" id="native-share">共有する</button><p class="muted small">このURLを知っている人がルームに参加できます。次に遊ぶときも同じURLで再開できます。</p></div>
+    <div id="share-setup"><p>一度設定すれば、別々のスマートフォンで同じゲームを操作できます。</p><p id="share-setup-hint" class="notice">Firebaseの初期設定が必要です。<a href="./docs/setup.html" target="_blank" rel="noopener noreferrer">設定手順を開く</a></p><label for="firebase-input">FirebaseのWebアプリ設定</label><textarea id="firebase-input" rows="7" spellcheck="false" placeholder='const firebaseConfig = { apiKey: "…", authDomain: "…", databaseURL: "…", projectId: "…", appId: "…" };'></textarea><button class="button primary" id="connect-share">共有ルームを作成</button><p class="muted small">今の進行状況を引き継ぎます。友達の登録・ログイン操作は不要です。</p></div>
+    <p id="share-error" class="notice" hidden role="alert"></p>
+  </dialog>
+  <dialog id="settings-dialog" class="sheet compact">
+    <div class="sheet-heading"><h2>設定</h2><button data-close class="icon-button" aria-label="閉じる">✕</button></div><p id="room-description"></p>
+    <button class="button secondary" id="reset-button">ゲームをリセット</button><button class="button secondary" id="new-room-button">別のゲームを始める</button><p class="muted small">リセットは同じルームの全員に反映されます。</p>
+  </dialog>
+  <dialog id="confirm-dialog" class="sheet compact"><div class="sheet-heading"><h2 id="confirm-title"></h2></div><p id="confirm-message"></p><div class="confirm-actions"><button class="button secondary" id="confirm-cancel">やめる</button><button class="button primary" id="confirm-ok">実行する</button></div></dialog>
+  <dialog id="about-dialog" class="sheet compact"><div class="sheet-heading"><h2>データ・使い方</h2><button data-close class="icon-button" aria-label="閉じる">✕</button></div><p>東京メトロ全9路線、駅名の重複をまとめた144駅から均等に抽選します。スタート駅・現在地・抽選済みの駅は除外します。乗換や立ち寄りだけの駅は除外しません。</p><p>現在地を変えても履歴と目的地を引き継ぎ、ルートを計算し直します。「見送る」でも抽選済みの駅は履歴に残ります。</p><p>駅名・番号・所在地は<a href="https://www.tokyometro.jp/station/index.html" target="_blank" rel="noopener noreferrer">東京メトロ公式情報</a>を基に作成。確認日：2026年11月29日。</p><p>各駅停車の経路と所要時間の概算です。実際の最速列車・発着時刻を示すものではありません。</p><p class="small muted">東京地下鉄株式会社が提供するサービスではありません。</p><a class="button secondary" href="./docs/setup.html" target="_blank" rel="noopener noreferrer">公開・共有の設定手順</a></dialog>
+  <script type="module" src="./js/app.mjs"></script>
+</body>
+</html>

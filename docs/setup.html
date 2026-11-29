@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>公開・共有の設定 | メトロさんぽ</title><link rel="stylesheet" href="../styles.css"><style>main.guide{max-width:760px;padding:30px 24px 60px;margin:auto;background:white;min-height:100vh}.guide h1{font-size:1.65rem;line-height:1.5;margin:25px 0 15px}.guide h2{margin:38px 0 16px;font-size:1.2rem}.guide p,.guide li{font-size:.95rem;line-height:1.95}.guide li{margin-bottom:13px}.guide ol{padding-left:1.4em}.guide code{font-size:.85em;background:#f1f4f9;padding:3px 5px;border-radius:4px}.guide pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f7fa;padding:16px;font-size:.8rem;line-height:1.7}.guide textarea{width:100%;height:240px;resize:vertical;font-size:.7rem;line-height:1.5;border:1px solid #d8dfe9;border-radius:10px;padding:12px}.guide .button{max-width:380px}.guide table{border-collapse:collapse;width:100%;font-size:.8rem}.guide th,.guide td{padding:10px;border-bottom:1px solid #ddd;text-align:left;vertical-align:top}</style></head>
+<body><main class="guide"><a href="../">メトロさんぽに戻る</a><h1>公開と、友達との共有を始める</h1><p>アプリ本体はGitHub Pages、ゲームの共有データはFirebase Realtime Databaseを使います。Firebaseを設定する前でも、1台での抽選・経路表示・保存は動きます。</p>
+<h2>1. GitHub Pagesに公開</h2><ol>
+<li><a href="https://github.com/new" target="_blank" rel="noopener noreferrer">GitHubで新しいリポジトリを作成</a>します。例：<code>metro-wander</code>。無料のPagesを使う場合は<strong>Public</strong>にします。</li>
+<li>ダウンロードしたZIPを展開し、プロジェクト内の<strong>中身</strong>をアップロードします。<code>index.html</code> がリポジトリの一番上にある状態にしてください。必要なのは <code>index.html</code>、<code>styles.css</code>、<code>icon.svg</code>、<code>firebase-config.js</code> と <code>js</code>、<code>data</code>、<code>docs</code>、<code>firebase</code> フォルダです。GitHubの「Add file → Upload files」からフォルダもドラッグできます。</li>
+<li>リポジトリの <strong>Settings → Pages → Build and deployment</strong> で、Sourceを <strong>Deploy from a branch</strong>、Branchを <strong>main / (root)</strong> にしてSaveします。</li>
+<li>数分後に表示される公開URLを開きます。<code>https://kazu080.github.io/metro-wander/</code> のようなURLです。エラーが出た場合はリポジトリのActionsを確認します。</li>
+</ol><p class="muted small">開発用のGitHub Actionsファイルも同梱しています。Actionsで公開する場合はPagesのSourceを「GitHub Actions」に変更してください。ブラウザからのアップロードでは「Deploy from a branch」で十分です。</p>
+<h2>2. Firebaseの無料プロジェクトを作る</h2><ol>
+<li><a href="https://console.firebase.google.com/" target="_blank" rel="noopener noreferrer">Firebase Console</a>で「プロジェクトを作成」。名前は自由です。Google Analyticsは不要です。<strong>Spark（無料）</strong>プランのまま進めます。請求アカウントやBlazeへの変更は不要です。</li>
+<li>プロジェクトの<strong>構築 / Build → Authentication → 始める → Sign-in method</strong>から <strong>匿名 / Anonymous</strong> を有効にします。友達にログイン画面は出ません。</li>
+<li><strong>Realtime Database → データベースを作成</strong>。地域は選択肢から近いもの（例：シンガポール）を選び、<strong>ロックモード</strong>で開始します。Cloud FirestoreではなくRealtime Databaseを選んでください。</li>
+<li>Realtime Databaseの<strong>ルール</strong>タブを開き、下のルール全体を貼り付けて<strong>公開 / Publish</strong>します。URLを知っている参加者本人だけがルームに参加・編集できる設定です。</li>
+</ol>
+<button class="button secondary" id="copy-rules">データベースルールをコピー</button><p id="copy-result" role="status" class="muted small"></p><details><summary>ルール全文を見る</summary><label for="rules" class="sr-only">データベースルール</label><textarea id="rules" readonly spellcheck="false"></textarea></details>
+<ol start="5"><li><strong>プロジェクトの概要 → Webアプリ追加（&lt;/&gt;）</strong>を選択してアプリを登録します。Hostingの設定は不要です。表示される <code>const firebaseConfig = { … };</code> の部分をコピーします。</li>
+<li>設定に <code>databaseURL</code> がなければ、Realtime Databaseの「データ」タブ上部にあるURLをコピーして追加します。例：<code>https://プロジェクト名-default-rtdb.asia-southeast1.firebasedatabase.app</code>。</li>
+<li>Authenticationの<strong>設定 → 承認済みドメイン</strong>に、公開先の <code>kazu080.github.io</code> を追加します。URLの <code>https://</code> やフォルダ名は入力しません。</li></ol>
+<h2>3. 共有ルームを作る</h2><ol>
+<li>公開したアプリの<strong>「友達と共有」</strong>を押し、FirebaseのWebアプリ設定を貼り付けます。</li>
+<li><strong>「共有ルームを作成」</strong>を押します。すでに抽選していた場合は、その進行状況も引き継ぎます。</li>
+<li><strong>「共有URLをコピー」</strong>し、友達に送ります。友達はURLを開くだけで、抽選・到着・現在地変更・リセットを同じ権限で操作できます。</li>
+<li>次回は<strong>同じ共有URL</strong>を開いて再開します。通常はこのブラウザに最後のルームも記憶されます。Safariのプライベートブラウズを使う場合も、共有URLを残しておけば再参加できます。</li>
+</ol><p>毎回設定を貼り付けたくない場合は、<code>firebase-config.js</code> の <code>null</code> をFirebaseのWebアプリ設定オブジェクトに置き換えてGitHubへ保存してください。これは公開用の接続情報です。<strong>サービスアカウントの秘密鍵、Admin SDKの認証情報は使いません。</strong></p>
+<h2>料金と制限</h2><p>確認時点（2026年11月29日）のSparkプランでは、Realtime Databaseは同時接続100、保存1GB、ダウンロード10GB/月の無料枠があります。友人数人での駅巡りを想定しています。無料枠やサービス仕様は変更される場合があります。<a href="https://firebase.google.com/pricing" target="_blank" rel="noopener noreferrer">Firebaseの料金表</a></p>
+<h2>うまく接続できないとき</h2><table><thead><tr><th>表示・症状</th><th>確認する場所</th></tr></thead><tbody>
+<tr><td>「匿名」を有効にしてください</td><td>AuthenticationのSign-in methodでAnonymousを有効にする。</td></tr>
+<tr><td>ルールを確認してください</td><td>Realtime Databaseのルールを全文置き換え、「公開」を押したか確認する。共有URL全体をコピーする。</td></tr>
+<tr><td>databaseURLが見つかりません</td><td>Realtime Databaseのデータタブに表示されるURLを設定に追加する。</td></tr>
+<tr><td>相手に同じ画面が出ない</td><td>公開URLだけでなく、アプリ内の「共同編集URL」を送る。末尾の <code>#room=…</code> 以下も必要。</td></tr>
+<tr><td>再接続しています</td><td>インターネット接続が戻ると自動で再開する。地下鉄で圏外の間は操作を待つ。</td></tr>
+<tr><td>友達の操作が反映されました</td><td>同時操作で先の更新が確定した状態。画面を見てもう一度操作する。</td></tr>
+</tbody></table>
+<h2>公開後の確認</h2><p>スマートフォン2台で同じ共有URLを開き、①片方が抽選 → もう片方の目的地・経路・履歴が更新、②もう片方が到着 → 両方の現在地が更新、③再読み込み → 状態を維持、④同時抽選 → 履歴は1駅だけ増加、を確認してください。</p><p><a href="./research.md">調査結果・経路計算の仕様</a> / <a href="https://docs.github.com/ja/pages/getting-started-with-github-pages/creating-a-github-pages-site" target="_blank" rel="noopener noreferrer">GitHub Pages公式手順</a></p>
+<script type="module">let rules='';try{const response=await fetch('../firebase/database.rules.json');if(!response.ok)throw new Error();rules=await response.text();document.getElementById('rules').value=rules;}catch{document.getElementById('copy-result').textContent='同梱の firebase/database.rules.json を開いてコピーしてください。';}document.getElementById('copy-rules').addEventListener('click',async()=>{if(!rules)return;try{await navigator.clipboard.writeText(rules);document.getElementById('copy-result').textContent='コピーしました。Realtime Databaseのルールに貼り付けて公開してください。';}catch{document.querySelector('details').open=true;document.getElementById('rules').select();document.getElementById('copy-result').textContent='ルールのテキストをコピーしてください。';}});</script>
+</main></body></html>

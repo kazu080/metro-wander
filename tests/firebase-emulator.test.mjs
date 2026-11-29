@@ -1,0 +1,38 @@
+import test, { before, after } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { initializeTestEnvironment, assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
+import { ref, get, set, update, runTransaction, serverTimestamp } from 'firebase/database';
+import { initialState, applyAction, randomHex } from '../js/game.mjs';
+const stations=JSON.parse(readFileSync(new URL('../data/stations.json',import.meta.url))).stations;
+let env, host, friend, outsider, unauth;
+const roomId=randomHex(16),key=randomHex(24),base=`rooms/${roomId}`;
+before(async()=>{
+  env=await initializeTestEnvironment({projectId:'demo-metro-wander',database:{host:'127.0.0.1',port:9000,rules:readFileSync(new URL('../firebase/database.rules.json',import.meta.url),'utf8')}});
+  host=env.authenticatedContext('host').database();friend=env.authenticatedContext('friend').database();outsider=env.authenticatedContext('outsider').database();unauth=env.unauthenticatedContext().database();
+});
+after(async()=>{await env?.cleanup();});
+test('real RTDB: secure room creation, invitation join and collaborative transactions',async()=>{
+  const seed=initialState();
+  await assertSucceeds(set(ref(host,base),{creatorUid:'host',inviteKey:key,createdAt:serverTimestamp(),members:{host:key},state:seed}));
+  await assertFails(get(ref(unauth,`${base}/state`)));
+  await assertFails(get(ref(outsider,base)));
+  await assertFails(get(ref(host,'rooms')));
+  await assertFails(set(ref(friend,`${base}/members/friend`),'wrong-invitation'));
+  await assertFails(set(ref(friend,`${base}/members/host`),key));
+  await assertSucceeds(set(ref(friend,`${base}/members/friend`),key));
+  assert.equal((await assertSucceeds(get(ref(friend,`${base}/state`)))).val().revision,0);
+  const start={type:'start',stationId:'roppongi-itchome',expectedRevision:0,eventId:randomHex()};
+  await assertSucceeds(runTransaction(ref(friend,`${base}/state`),s=>s?applyAction(s,start,stations):s,{applyLocally:false}));
+  await assertFails(set(ref(outsider,`${base}/state`),applyAction({...seed,revision:1,start:'roppongi-itchome',current:'roppongi-itchome'},{type:'draw',stationId:'asakusa',expectedRevision:1,eventId:randomHex()},stations)));
+  await assertFails(update(ref(host,base),{inviteKey:randomHex(24)}));
+  await assertFails(set(ref(friend,`${base}/state`),seed));
+  const snapshot=(await get(ref(host,`${base}/state`))).val();
+  const a={type:'draw',stationId:'asakusa',expectedRevision:snapshot.revision,eventId:randomHex()};
+  const b={...a,stationId:'ogikubo',eventId:randomHex()};
+  const results=await Promise.all([host,friend].map((db,i)=>runTransaction(ref(db,`${base}/state`),s=>{if(!s)return s;try{return applyAction(s,i?a:b,stations);}catch{return undefined;}},{applyLocally:false})));
+  assert.equal(results.filter(r=>r.committed).length,1);
+  const result=(await get(ref(host,`${base}/state`))).val();assert.equal(result.historyCount,1);
+  assert.ok(['asakusa','ogikubo'].includes(result.destination));
+  await assertFails(set(ref(friend,base),null));
+});

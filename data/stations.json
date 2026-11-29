@@ -1,0 +1,1784 @@
+{
+  "version": "2026-11-29",
+  "verifiedAt": "2026-11-29",
+  "stations": [
+    {
+      "id": "aoyama-itchome",
+      "name": "青山一丁目",
+      "kana": "あおやまいっちょうめ",
+      "numbers": [
+        "G04",
+        "Z03"
+      ],
+      "addresses": [
+        "東京都港区南青山1-1-19"
+      ],
+      "source": "https://www.tokyometro.jp/station/aoyama-itchome/index.html"
+    },
+    {
+      "id": "akasaka",
+      "name": "赤坂",
+      "kana": "あかさか",
+      "numbers": [
+        "C06"
+      ],
+      "addresses": [
+        "東京都港区赤坂5-4-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/akasaka/index.html"
+    },
+    {
+      "id": "akasaka-mitsuke",
+      "name": "赤坂見附",
+      "kana": "あかさかみつけ",
+      "numbers": [
+        "G05",
+        "M13"
+      ],
+      "addresses": [
+        "東京都港区赤坂3-1-6"
+      ],
+      "source": "https://www.tokyometro.jp/station/akasaka-mitsuke/index.html"
+    },
+    {
+      "id": "akabane-iwabuchi",
+      "name": "赤羽岩淵",
+      "kana": "あかばねいわぶち",
+      "numbers": [
+        "N19"
+      ],
+      "addresses": [
+        "東京都北区赤羽1-52-8"
+      ],
+      "source": "https://www.tokyometro.jp/station/akabane-iwabuchi/index.html"
+    },
+    {
+      "id": "akihabara",
+      "name": "秋葉原",
+      "kana": "あきはばら",
+      "numbers": [
+        "H16"
+      ],
+      "addresses": [
+        "東京都千代田区神田佐久間町1-21"
+      ],
+      "source": "https://www.tokyometro.jp/station/akihabara/index.html"
+    },
+    {
+      "id": "asakusa",
+      "name": "浅草",
+      "kana": "あさくさ",
+      "numbers": [
+        "G19"
+      ],
+      "addresses": [
+        "東京都台東区浅草1-1-3"
+      ],
+      "source": "https://www.tokyometro.jp/station/asakusa/index.html"
+    },
+    {
+      "id": "azabu-juban",
+      "name": "麻布十番",
+      "kana": "あざぶじゅうばん",
+      "numbers": [
+        "N04"
+      ],
+      "addresses": [
+        "東京都港区麻布十番4-4-9先"
+      ],
+      "source": "https://www.tokyometro.jp/station/azabu-juban/index.html"
+    },
+    {
+      "id": "ayase",
+      "name": "綾瀬",
+      "kana": "あやせ",
+      "numbers": [
+        "C19"
+      ],
+      "addresses": [
+        "東京都足立区綾瀬3-1-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/ayase/index.html"
+    },
+    {
+      "id": "awajicho",
+      "name": "淡路町",
+      "kana": "あわじちょう",
+      "numbers": [
+        "M19"
+      ],
+      "addresses": [
+        "東京都千代田区神田淡路町1-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/awajicho/index.html"
+    },
+    {
+      "id": "iidabashi",
+      "name": "飯田橋",
+      "kana": "いいだばし",
+      "numbers": [
+        "T06",
+        "Y13",
+        "N10"
+      ],
+      "addresses": [
+        "東京都新宿区神楽坂1-13",
+        "東京都千代田区飯田橋4-10-3"
+      ],
+      "source": "https://www.tokyometro.jp/station/iidabashi/index.html"
+    },
+    {
+      "id": "ikebukuro",
+      "name": "池袋",
+      "kana": "いけぶくろ",
+      "numbers": [
+        "M25",
+        "Y09",
+        "F09"
+      ],
+      "addresses": [
+        "東京都豊島区西池袋3-28-14",
+        "東京都豊島区南池袋1-28-1",
+        "東京都豊島区西池袋1-12-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/ikebukuro/index.html"
+    },
+    {
+      "id": "ichigaya",
+      "name": "市ケ谷",
+      "kana": "いちがや",
+      "numbers": [
+        "Y14",
+        "N09"
+      ],
+      "addresses": [
+        "東京都千代田区九段北4-4-1",
+        "東京都新宿区市谷田町1丁目先"
+      ],
+      "source": "https://www.tokyometro.jp/station/ichigaya/index.html"
+    },
+    {
+      "id": "inaricho",
+      "name": "稲荷町",
+      "kana": "いなりちょう",
+      "numbers": [
+        "G17"
+      ],
+      "addresses": [
+        "東京都台東区東上野3-33-11"
+      ],
+      "source": "https://www.tokyometro.jp/station/inaricho/index.html"
+    },
+    {
+      "id": "iriya",
+      "name": "入谷",
+      "kana": "いりや",
+      "numbers": [
+        "H19"
+      ],
+      "addresses": [
+        "東京都台東区下谷2-15-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/iriya/index.html"
+    },
+    {
+      "id": "ueno",
+      "name": "上野",
+      "kana": "うえの",
+      "numbers": [
+        "G16",
+        "H18"
+      ],
+      "addresses": [
+        "東京都台東区東上野3-19-6"
+      ],
+      "source": "https://www.tokyometro.jp/station/ueno/index.html"
+    },
+    {
+      "id": "ueno-hirokoji",
+      "name": "上野広小路",
+      "kana": "うえのひろこうじ",
+      "numbers": [
+        "G15"
+      ],
+      "addresses": [
+        "東京都台東区上野3-29-3"
+      ],
+      "source": "https://www.tokyometro.jp/station/ueno-hirokoji/index.html"
+    },
+    {
+      "id": "urayasu",
+      "name": "浦安",
+      "kana": "うらやす",
+      "numbers": [
+        "T18"
+      ],
+      "addresses": [
+        "千葉県浦安市北栄1-13-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/urayasu/index.html"
+    },
+    {
+      "id": "edogawabashi",
+      "name": "江戸川橋",
+      "kana": "えどがわばし",
+      "numbers": [
+        "Y12"
+      ],
+      "addresses": [
+        "東京都文京区関口1-19-6"
+      ],
+      "source": "https://www.tokyometro.jp/station/edogawabashi/index.html"
+    },
+    {
+      "id": "ebisu",
+      "name": "恵比寿",
+      "kana": "えびす",
+      "numbers": [
+        "H02"
+      ],
+      "addresses": [
+        "東京都渋谷区恵比寿南1-5-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/ebisu/index.html"
+    },
+    {
+      "id": "oji",
+      "name": "王子",
+      "kana": "おうじ",
+      "numbers": [
+        "N16"
+      ],
+      "addresses": [
+        "東京都北区王子1-10-18"
+      ],
+      "source": "https://www.tokyometro.jp/station/oji/index.html"
+    },
+    {
+      "id": "oji-kamiya",
+      "name": "王子神谷",
+      "kana": "おうじかみや",
+      "numbers": [
+        "N17"
+      ],
+      "addresses": [
+        "東京都北区王子5-2-11"
+      ],
+      "source": "https://www.tokyometro.jp/station/oji-kamiya/index.html"
+    },
+    {
+      "id": "otemachi",
+      "name": "大手町",
+      "kana": "おおてまち",
+      "numbers": [
+        "M18",
+        "T09",
+        "C11",
+        "Z08"
+      ],
+      "addresses": [
+        "東京都千代田区大手町1-6-1",
+        "東京都千代田区大手町2-1-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/otemachi/index.html"
+    },
+    {
+      "id": "ogikubo",
+      "name": "荻窪",
+      "kana": "おぎくぼ",
+      "numbers": [
+        "M01"
+      ],
+      "addresses": [
+        "東京都杉並区荻窪5-31-7"
+      ],
+      "source": "https://www.tokyometro.jp/station/ogikubo/index.html"
+    },
+    {
+      "id": "oshiage",
+      "name": "押上〈スカイツリー前〉",
+      "kana": "おしあげ〈すかいつりーまえ〉",
+      "numbers": [
+        "Z14"
+      ],
+      "addresses": [
+        "東京都墨田区押上1-1-65"
+      ],
+      "source": "https://www.tokyometro.jp/station/oshiage/index.html"
+    },
+    {
+      "id": "ochiai",
+      "name": "落合",
+      "kana": "おちあい",
+      "numbers": [
+        "T02"
+      ],
+      "addresses": [
+        "東京都新宿区上落合2-13-7"
+      ],
+      "source": "https://www.tokyometro.jp/station/ochiai/index.html"
+    },
+    {
+      "id": "ochanomizu",
+      "name": "御茶ノ水",
+      "kana": "おちゃのみず",
+      "numbers": [
+        "M20"
+      ],
+      "addresses": [
+        "東京都文京区湯島1-5-8"
+      ],
+      "source": "https://www.tokyometro.jp/station/ochanomizu/index.html"
+    },
+    {
+      "id": "omote-sando",
+      "name": "表参道",
+      "kana": "おもてさんどう",
+      "numbers": [
+        "G02",
+        "C04",
+        "Z02"
+      ],
+      "addresses": [
+        "東京都港区北青山3-6-12"
+      ],
+      "source": "https://www.tokyometro.jp/station/omote-sando/index.html"
+    },
+    {
+      "id": "kagurazaka",
+      "name": "神楽坂",
+      "kana": "かぐらざか",
+      "numbers": [
+        "T05"
+      ],
+      "addresses": [
+        "東京都新宿区矢来町112"
+      ],
+      "source": "https://www.tokyometro.jp/station/kagurazaka/index.html"
+    },
+    {
+      "id": "kasai",
+      "name": "葛西",
+      "kana": "かさい",
+      "numbers": [
+        "T17"
+      ],
+      "addresses": [
+        "東京都江戸川区中葛西5-43-11"
+      ],
+      "source": "https://www.tokyometro.jp/station/kasai/index.html"
+    },
+    {
+      "id": "kasumigaseki",
+      "name": "霞ケ関",
+      "kana": "かすみがせき",
+      "numbers": [
+        "M15",
+        "H07",
+        "C08"
+      ],
+      "addresses": [
+        "東京都千代田区霞が関2-1-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/kasumigaseki/index.html"
+    },
+    {
+      "id": "kanamecho",
+      "name": "要町",
+      "kana": "かなめちょう",
+      "numbers": [
+        "Y08",
+        "F08"
+      ],
+      "addresses": [
+        "東京都豊島区要町1-1-10"
+      ],
+      "source": "https://www.tokyometro.jp/station/kanamecho/index.html"
+    },
+    {
+      "id": "kamiyacho",
+      "name": "神谷町",
+      "kana": "かみやちょう",
+      "numbers": [
+        "H05"
+      ],
+      "addresses": [
+        "東京都港区虎ノ門5-12-11"
+      ],
+      "source": "https://www.tokyometro.jp/station/kamiyacho/index.html"
+    },
+    {
+      "id": "kayabacho",
+      "name": "茅場町",
+      "kana": "かやばちょう",
+      "numbers": [
+        "H13",
+        "T11"
+      ],
+      "addresses": [
+        "東京都中央区日本橋茅場町1-4-6先"
+      ],
+      "source": "https://www.tokyometro.jp/station/kayabacho/index.html"
+    },
+    {
+      "id": "kanda",
+      "name": "神田",
+      "kana": "かんだ",
+      "numbers": [
+        "G13"
+      ],
+      "addresses": [
+        "東京都千代田区神田須田町1-16"
+      ],
+      "source": "https://www.tokyometro.jp/station/kanda/index.html"
+    },
+    {
+      "id": "gaiemmae",
+      "name": "外苑前",
+      "kana": "がいえんまえ",
+      "numbers": [
+        "G03"
+      ],
+      "addresses": [
+        "東京都港区北青山2-7-16"
+      ],
+      "source": "https://www.tokyometro.jp/station/gaiemmae/index.html"
+    },
+    {
+      "id": "kita-ayase",
+      "name": "北綾瀬",
+      "kana": "きたあやせ",
+      "numbers": [
+        "C20"
+      ],
+      "addresses": [
+        "東京都足立区谷中2-6-21"
+      ],
+      "source": "https://www.tokyometro.jp/station/kita-ayase/index.html"
+    },
+    {
+      "id": "kita-sando",
+      "name": "北参道",
+      "kana": "きたさんどう",
+      "numbers": [
+        "F14"
+      ],
+      "addresses": [
+        "東京都渋谷区千駄ヶ谷4-7-11"
+      ],
+      "source": "https://www.tokyometro.jp/station/kita-sando/index.html"
+    },
+    {
+      "id": "kita-senju",
+      "name": "北千住",
+      "kana": "きたせんじゅ",
+      "numbers": [
+        "H22",
+        "C18"
+      ],
+      "addresses": [
+        "東京都足立区千住2-63"
+      ],
+      "source": "https://www.tokyometro.jp/station/kita-senju/index.html"
+    },
+    {
+      "id": "kiba",
+      "name": "木場",
+      "kana": "きば",
+      "numbers": [
+        "T13"
+      ],
+      "addresses": [
+        "東京都江東区木場5-5-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/kiba/index.html"
+    },
+    {
+      "id": "kyobashi",
+      "name": "京橋",
+      "kana": "きょうばし",
+      "numbers": [
+        "G10"
+      ],
+      "addresses": [
+        "東京都中央区京橋2-2-10"
+      ],
+      "source": "https://www.tokyometro.jp/station/kyobashi/index.html"
+    },
+    {
+      "id": "kiyosumi-shirakawa",
+      "name": "清澄白河",
+      "kana": "きよすみしらかわ",
+      "numbers": [
+        "Z11"
+      ],
+      "addresses": [
+        "東京都江東区白河1-6-13"
+      ],
+      "source": "https://www.tokyometro.jp/station/kiyosumi-shirakawa/index.html"
+    },
+    {
+      "id": "kinshicho",
+      "name": "錦糸町",
+      "kana": "きんしちょう",
+      "numbers": [
+        "Z13"
+      ],
+      "addresses": [
+        "東京都墨田区江東橋3-14-6先"
+      ],
+      "source": "https://www.tokyometro.jp/station/kinshicho/index.html"
+    },
+    {
+      "id": "gyotoku",
+      "name": "行徳",
+      "kana": "ぎょうとく",
+      "numbers": [
+        "T20"
+      ],
+      "addresses": [
+        "千葉県市川市行徳駅前2-4-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/gyotoku/index.html"
+    },
+    {
+      "id": "ginza",
+      "name": "銀座",
+      "kana": "ぎんざ",
+      "numbers": [
+        "G09",
+        "M16",
+        "H09"
+      ],
+      "addresses": [
+        "東京都中央区銀座4-1-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/ginza/index.html"
+    },
+    {
+      "id": "ginza-itchome",
+      "name": "銀座一丁目",
+      "kana": "ぎんざいっちょうめ",
+      "numbers": [
+        "Y19"
+      ],
+      "addresses": [
+        "東京都中央区銀座1-7-12"
+      ],
+      "source": "https://www.tokyometro.jp/station/ginza-itchome/index.html"
+    },
+    {
+      "id": "kudanshita",
+      "name": "九段下",
+      "kana": "くだんした",
+      "numbers": [
+        "T07",
+        "Z06"
+      ],
+      "addresses": [
+        "東京都千代田区九段南1-6-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/kudanshita/index.html"
+    },
+    {
+      "id": "kojimachi",
+      "name": "麴町",
+      "kana": "こうじまち",
+      "numbers": [
+        "Y15"
+      ],
+      "addresses": [
+        "東京都千代田区麹町3-2先"
+      ],
+      "source": "https://www.tokyometro.jp/station/kojimachi/index.html"
+    },
+    {
+      "id": "korakuen",
+      "name": "後楽園",
+      "kana": "こうらくえん",
+      "numbers": [
+        "M22",
+        "N11"
+      ],
+      "addresses": [
+        "東京都文京区春日1-2-3"
+      ],
+      "source": "https://www.tokyometro.jp/station/korakuen/index.html"
+    },
+    {
+      "id": "kotake-mukaihara",
+      "name": "小竹向原",
+      "kana": "こたけむかいはら",
+      "numbers": [
+        "Y06",
+        "F06"
+      ],
+      "addresses": [
+        "東京都練馬区小竹町2-16-15"
+      ],
+      "source": "https://www.tokyometro.jp/station/kotake-mukaihara/index.html"
+    },
+    {
+      "id": "kokkai-gijidomae",
+      "name": "国会議事堂前",
+      "kana": "こっかいぎじどうまえ",
+      "numbers": [
+        "M14",
+        "C07"
+      ],
+      "addresses": [
+        "東京都千代田区永田町1-7-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/kokkai-gijidomae/index.html"
+    },
+    {
+      "id": "kodemmacho",
+      "name": "小伝馬町",
+      "kana": "こでんまちょう",
+      "numbers": [
+        "H15"
+      ],
+      "addresses": [
+        "東京都中央区日本橋小伝馬町11-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/kodemmacho/index.html"
+    },
+    {
+      "id": "komagome",
+      "name": "駒込",
+      "kana": "こまごめ",
+      "numbers": [
+        "N14"
+      ],
+      "addresses": [
+        "東京都豊島区駒込2-1-40"
+      ],
+      "source": "https://www.tokyometro.jp/station/komagome/index.html"
+    },
+    {
+      "id": "gokokuji",
+      "name": "護国寺",
+      "kana": "ごこくじ",
+      "numbers": [
+        "Y11"
+      ],
+      "addresses": [
+        "東京都文京区大塚5-40-8"
+      ],
+      "source": "https://www.tokyometro.jp/station/gokokuji/index.html"
+    },
+    {
+      "id": "sakuradamon",
+      "name": "桜田門",
+      "kana": "さくらだもん",
+      "numbers": [
+        "Y17"
+      ],
+      "addresses": [
+        "東京都千代田区霞が関2-1-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/sakuradamon/index.html"
+    },
+    {
+      "id": "shibuya",
+      "name": "渋谷",
+      "kana": "しぶや",
+      "numbers": [
+        "G01",
+        "Z01",
+        "F16"
+      ],
+      "addresses": [
+        "東京都渋谷区渋谷二丁目21番-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/shibuya/index.html"
+    },
+    {
+      "id": "shimo",
+      "name": "志茂",
+      "kana": "しも",
+      "numbers": [
+        "N18"
+      ],
+      "addresses": [
+        "東京都北区志茂2-1-18"
+      ],
+      "source": "https://www.tokyometro.jp/station/shimo/index.html"
+    },
+    {
+      "id": "shirokane-takanawa",
+      "name": "白金高輪",
+      "kana": "しろかねたかなわ",
+      "numbers": [
+        "N03"
+      ],
+      "addresses": [
+        "東京都港区高輪1-3-20先"
+      ],
+      "source": "https://www.tokyometro.jp/station/shirokane-takanawa/index.html"
+    },
+    {
+      "id": "shirokanedai",
+      "name": "白金台",
+      "kana": "しろかねだい",
+      "numbers": [
+        "N02"
+      ],
+      "addresses": [
+        "東京都港区白金台4-5-10"
+      ],
+      "source": "https://www.tokyometro.jp/station/shirokanedai/index.html"
+    },
+    {
+      "id": "shin-otsuka",
+      "name": "新大塚",
+      "kana": "しんおおつか",
+      "numbers": [
+        "M24"
+      ],
+      "addresses": [
+        "東京都文京区大塚4-51-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/shin-otsuka/index.html"
+    },
+    {
+      "id": "shin-ochanomizu",
+      "name": "新御茶ノ水",
+      "kana": "しんおちゃのみず",
+      "numbers": [
+        "C12"
+      ],
+      "addresses": [
+        "東京都千代田区神田駿河台3丁目先"
+      ],
+      "source": "https://www.tokyometro.jp/station/shin-ochanomizu/index.html"
+    },
+    {
+      "id": "shin-kiba",
+      "name": "新木場",
+      "kana": "しんきば",
+      "numbers": [
+        "Y24"
+      ],
+      "addresses": [
+        "東京都江東区新木場1-6先"
+      ],
+      "source": "https://www.tokyometro.jp/station/shin-kiba/index.html"
+    },
+    {
+      "id": "shin-koenji",
+      "name": "新高円寺",
+      "kana": "しんこうえんじ",
+      "numbers": [
+        "M03"
+      ],
+      "addresses": [
+        "東京都杉並区高円寺南2-20-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/shin-koenji/index.html"
+    },
+    {
+      "id": "shinjuku",
+      "name": "新宿",
+      "kana": "しんじゅく",
+      "numbers": [
+        "M08"
+      ],
+      "addresses": [
+        "東京都新宿区西新宿1丁目西口地下街1号"
+      ],
+      "source": "https://www.tokyometro.jp/station/shinjuku/index.html"
+    },
+    {
+      "id": "shinjuku-gyoemmae",
+      "name": "新宿御苑前",
+      "kana": "しんじゅくぎょえんまえ",
+      "numbers": [
+        "M10"
+      ],
+      "addresses": [
+        "東京都新宿区新宿1-7-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/shinjuku-gyoemmae/index.html"
+    },
+    {
+      "id": "shinjuku-sanchome",
+      "name": "新宿三丁目",
+      "kana": "しんじゅくさんちょうめ",
+      "numbers": [
+        "M09",
+        "F13"
+      ],
+      "addresses": [
+        "東京都新宿区新宿3-14-1",
+        "東京都新宿区新宿5-18-22"
+      ],
+      "source": "https://www.tokyometro.jp/station/shinjuku-sanchome/index.html"
+    },
+    {
+      "id": "shintomicho",
+      "name": "新富町",
+      "kana": "しんとみちょう",
+      "numbers": [
+        "Y20"
+      ],
+      "addresses": [
+        "東京都中央区築地1-1-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/shintomicho/index.html"
+    },
+    {
+      "id": "shin-nakano",
+      "name": "新中野",
+      "kana": "しんなかの",
+      "numbers": [
+        "M05"
+      ],
+      "addresses": [
+        "東京都中野区中央4-2-15"
+      ],
+      "source": "https://www.tokyometro.jp/station/shin-nakano/index.html"
+    },
+    {
+      "id": "shimbashi",
+      "name": "新橋",
+      "kana": "しんばし",
+      "numbers": [
+        "G08"
+      ],
+      "addresses": [
+        "東京都港区新橋2-17-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/shimbashi/index.html"
+    },
+    {
+      "id": "jimbocho",
+      "name": "神保町",
+      "kana": "じんぼうちょう",
+      "numbers": [
+        "Z07"
+      ],
+      "addresses": [
+        "東京都千代田区神田神保町2-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/jimbocho/index.html"
+    },
+    {
+      "id": "suitengumae",
+      "name": "水天宮前",
+      "kana": "すいてんぐうまえ",
+      "numbers": [
+        "Z10"
+      ],
+      "addresses": [
+        "東京都中央区日本橋蛎殻町2-1-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/suitengumae/index.html"
+    },
+    {
+      "id": "suehirocho",
+      "name": "末広町",
+      "kana": "すえひろちょう",
+      "numbers": [
+        "G14"
+      ],
+      "addresses": [
+        "東京都千代田区外神田4-7-3"
+      ],
+      "source": "https://www.tokyometro.jp/station/suehirocho/index.html"
+    },
+    {
+      "id": "sumiyoshi",
+      "name": "住吉",
+      "kana": "すみよし",
+      "numbers": [
+        "Z12"
+      ],
+      "addresses": [
+        "東京都江東区猿江2-9-10"
+      ],
+      "source": "https://www.tokyometro.jp/station/sumiyoshi/index.html"
+    },
+    {
+      "id": "senkawa",
+      "name": "千川",
+      "kana": "せんかわ",
+      "numbers": [
+        "Y07",
+        "F07"
+      ],
+      "addresses": [
+        "東京都豊島区要町3-10-7"
+      ],
+      "source": "https://www.tokyometro.jp/station/senkawa/index.html"
+    },
+    {
+      "id": "sendagi",
+      "name": "千駄木",
+      "kana": "せんだぎ",
+      "numbers": [
+        "C15"
+      ],
+      "addresses": [
+        "東京都文京区千駄木3-36-7"
+      ],
+      "source": "https://www.tokyometro.jp/station/sendagi/index.html"
+    },
+    {
+      "id": "zoshigaya",
+      "name": "雑司が谷",
+      "kana": "ぞうしがや",
+      "numbers": [
+        "F10"
+      ],
+      "addresses": [
+        "東京都豊島区雑司が谷2-6-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/zoshigaya/index.html"
+    },
+    {
+      "id": "takadanobaba",
+      "name": "高田馬場",
+      "kana": "たかだのばば",
+      "numbers": [
+        "T03"
+      ],
+      "addresses": [
+        "東京都新宿区高田馬場1-35-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/takadanobaba/index.html"
+    },
+    {
+      "id": "takebashi",
+      "name": "竹橋",
+      "kana": "たけばし",
+      "numbers": [
+        "T08"
+      ],
+      "addresses": [
+        "東京都千代田区一ツ橋1-1-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/takebashi/index.html"
+    },
+    {
+      "id": "tatsumi",
+      "name": "辰巳",
+      "kana": "たつみ",
+      "numbers": [
+        "Y23"
+      ],
+      "addresses": [
+        "東京都江東区辰巳1-1-44"
+      ],
+      "source": "https://www.tokyometro.jp/station/tatsumi/index.html"
+    },
+    {
+      "id": "tameike-sanno",
+      "name": "溜池山王",
+      "kana": "ためいけさんのう",
+      "numbers": [
+        "G06",
+        "N06"
+      ],
+      "addresses": [
+        "東京都千代田区永田町2-11-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/tameike-sanno/index.html"
+    },
+    {
+      "id": "tawaramachi",
+      "name": "田原町",
+      "kana": "たわらまち",
+      "numbers": [
+        "G18"
+      ],
+      "addresses": [
+        "東京都台東区西浅草1-1-18"
+      ],
+      "source": "https://www.tokyometro.jp/station/tawaramachi/index.html"
+    },
+    {
+      "id": "chikatetsu-akatsuka",
+      "name": "地下鉄赤塚",
+      "kana": "ちかてつあかつか",
+      "numbers": [
+        "Y03",
+        "F03"
+      ],
+      "addresses": [
+        "東京都練馬区北町8-37-16"
+      ],
+      "source": "https://www.tokyometro.jp/station/chikatetsu-akatsuka/index.html"
+    },
+    {
+      "id": "chikatetsu-narimasu",
+      "name": "地下鉄成増",
+      "kana": "ちかてつなります",
+      "numbers": [
+        "Y02",
+        "F02"
+      ],
+      "addresses": [
+        "東京都板橋区成増2-11-3"
+      ],
+      "source": "https://www.tokyometro.jp/station/chikatetsu-narimasu/index.html"
+    },
+    {
+      "id": "tsukishima",
+      "name": "月島",
+      "kana": "つきしま",
+      "numbers": [
+        "Y21"
+      ],
+      "addresses": [
+        "東京都中央区月島1-3-9先"
+      ],
+      "source": "https://www.tokyometro.jp/station/tsukishima/index.html"
+    },
+    {
+      "id": "tsukiji",
+      "name": "築地",
+      "kana": "つきじ",
+      "numbers": [
+        "H11"
+      ],
+      "addresses": [
+        "東京都中央区築地3-15-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/tsukiji/index.html"
+    },
+    {
+      "id": "tokyo",
+      "name": "東京",
+      "kana": "とうきょう",
+      "numbers": [
+        "M17"
+      ],
+      "addresses": [
+        "東京都千代田区丸の内1-6-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/tokyo/index.html"
+    },
+    {
+      "id": "todaimae",
+      "name": "東大前",
+      "kana": "とうだいまえ",
+      "numbers": [
+        "N12"
+      ],
+      "addresses": [
+        "東京都文京区向丘1-19-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/todaimae/index.html"
+    },
+    {
+      "id": "toyocho",
+      "name": "東陽町",
+      "kana": "とうようちょう",
+      "numbers": [
+        "T14"
+      ],
+      "addresses": [
+        "東京都江東区東陽4-2-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/toyocho/index.html"
+    },
+    {
+      "id": "toyosu",
+      "name": "豊洲",
+      "kana": "とよす",
+      "numbers": [
+        "Y22"
+      ],
+      "addresses": [
+        "東京都江東区豊洲4-1-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/toyosu/index.html"
+    },
+    {
+      "id": "toranomon",
+      "name": "虎ノ門",
+      "kana": "とらのもん",
+      "numbers": [
+        "G07"
+      ],
+      "addresses": [
+        "東京都港区虎ノ門1-1-28号先"
+      ],
+      "source": "https://www.tokyometro.jp/station/toranomon/index.html"
+    },
+    {
+      "id": "toranomon-hills",
+      "name": "虎ノ門ヒルズ",
+      "kana": "とらのもんひるず",
+      "numbers": [
+        "H06"
+      ],
+      "addresses": [
+        "東京都港区虎ノ門1-22-12"
+      ],
+      "source": "https://www.tokyometro.jp/station/toranomon-hills/index.html"
+    },
+    {
+      "id": "naka-okachimachi",
+      "name": "仲御徒町",
+      "kana": "なかおかちまち",
+      "numbers": [
+        "H17"
+      ],
+      "addresses": [
+        "東京都台東区上野5-24-12"
+      ],
+      "source": "https://www.tokyometro.jp/station/naka-okachimachi/index.html"
+    },
+    {
+      "id": "nakano",
+      "name": "中野",
+      "kana": "なかの",
+      "numbers": [
+        "T01"
+      ],
+      "addresses": [
+        "東京都中野区中野5-31-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/nakano/index.html"
+    },
+    {
+      "id": "nakano-sakaue",
+      "name": "中野坂上",
+      "kana": "なかのさかうえ",
+      "numbers": [
+        "M06"
+      ],
+      "addresses": [
+        "東京都中野区本町2-48-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/nakano-sakaue/index.html"
+    },
+    {
+      "id": "nakano-shimbashi",
+      "name": "中野新橋",
+      "kana": "なかのしんばし",
+      "numbers": [
+        "Mb05"
+      ],
+      "addresses": [
+        "東京都中野区弥生町2-26-8"
+      ],
+      "source": "https://www.tokyometro.jp/station/nakano-shimbashi/index.html"
+    },
+    {
+      "id": "nakano-fujimicho",
+      "name": "中野富士見町",
+      "kana": "なかのふじみちょう",
+      "numbers": [
+        "Mb04"
+      ],
+      "addresses": [
+        "東京都中野区弥生町5-24-4"
+      ],
+      "source": "https://www.tokyometro.jp/station/nakano-fujimicho/index.html"
+    },
+    {
+      "id": "naka-meguro",
+      "name": "中目黒",
+      "kana": "なかめぐろ",
+      "numbers": [
+        "H01"
+      ],
+      "addresses": [
+        "東京都目黒区上目黒3-4-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/naka-meguro/index.html"
+    },
+    {
+      "id": "nagatacho",
+      "name": "永田町",
+      "kana": "ながたちょう",
+      "numbers": [
+        "Y16",
+        "Z04",
+        "N07"
+      ],
+      "addresses": [
+        "東京都千代田区永田町1-11-28先"
+      ],
+      "source": "https://www.tokyometro.jp/station/nagatacho/index.html"
+    },
+    {
+      "id": "nishi-kasai",
+      "name": "西葛西",
+      "kana": "にしかさい",
+      "numbers": [
+        "T16"
+      ],
+      "addresses": [
+        "東京都江戸川区西葛西6-14-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/nishi-kasai/index.html"
+    },
+    {
+      "id": "nishigahara",
+      "name": "西ケ原",
+      "kana": "にしがはら",
+      "numbers": [
+        "N15"
+      ],
+      "addresses": [
+        "東京都北区西ケ原2-3-8"
+      ],
+      "source": "https://www.tokyometro.jp/station/nishigahara/index.html"
+    },
+    {
+      "id": "nishi-shinjuku",
+      "name": "西新宿",
+      "kana": "にししんじゅく",
+      "numbers": [
+        "M07"
+      ],
+      "addresses": [
+        "東京都新宿区西新宿6-7-51"
+      ],
+      "source": "https://www.tokyometro.jp/station/nishi-shinjuku/index.html"
+    },
+    {
+      "id": "nishi-nippori",
+      "name": "西日暮里",
+      "kana": "にしにっぽり",
+      "numbers": [
+        "C16"
+      ],
+      "addresses": [
+        "東京都荒川区西日暮里5-14-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/nishi-nippori/index.html"
+    },
+    {
+      "id": "nishi-funabashi",
+      "name": "西船橋",
+      "kana": "にしふなばし",
+      "numbers": [
+        "T23"
+      ],
+      "addresses": [
+        "千葉県船橋市西船4-27-7"
+      ],
+      "source": "https://www.tokyometro.jp/station/nishi-funabashi/index.html"
+    },
+    {
+      "id": "nishi-waseda",
+      "name": "西早稲田",
+      "kana": "にしわせだ",
+      "numbers": [
+        "F11"
+      ],
+      "addresses": [
+        "東京都新宿区戸山3-18-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/nishi-waseda/index.html"
+    },
+    {
+      "id": "nijubashimae",
+      "name": "二重橋前〈丸の内〉",
+      "kana": "にじゅうばしまえ〈まるのうち〉",
+      "numbers": [
+        "C10"
+      ],
+      "addresses": [
+        "東京都千代田区丸の内2-3-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/nijubashimae/index.html"
+    },
+    {
+      "id": "nihombashi",
+      "name": "日本橋",
+      "kana": "にほんばし",
+      "numbers": [
+        "G11",
+        "T10"
+      ],
+      "addresses": [
+        "東京都中央区日本橋1-3-11先"
+      ],
+      "source": "https://www.tokyometro.jp/station/nihombashi/index.html"
+    },
+    {
+      "id": "ningyocho",
+      "name": "人形町",
+      "kana": "にんぎょうちょう",
+      "numbers": [
+        "H14"
+      ],
+      "addresses": [
+        "東京都中央区日本橋人形町2-6-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/ningyocho/index.html"
+    },
+    {
+      "id": "nezu",
+      "name": "根津",
+      "kana": "ねづ",
+      "numbers": [
+        "C14"
+      ],
+      "addresses": [
+        "東京都文京区根津1-3-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/nezu/index.html"
+    },
+    {
+      "id": "nogizaka",
+      "name": "乃木坂",
+      "kana": "のぎざか",
+      "numbers": [
+        "C05"
+      ],
+      "addresses": [
+        "東京都港区南青山1-25-8"
+      ],
+      "source": "https://www.tokyometro.jp/station/nogizaka/index.html"
+    },
+    {
+      "id": "hatchobori",
+      "name": "八丁堀",
+      "kana": "はっちょうぼり",
+      "numbers": [
+        "H12"
+      ],
+      "addresses": [
+        "東京都中央区八丁堀2-22-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/hatchobori/index.html"
+    },
+    {
+      "id": "hanzomon",
+      "name": "半蔵門",
+      "kana": "はんぞうもん",
+      "numbers": [
+        "Z05"
+      ],
+      "addresses": [
+        "東京都千代田区麹町1-6先"
+      ],
+      "source": "https://www.tokyometro.jp/station/hanzomon/index.html"
+    },
+    {
+      "id": "baraki-nakayama",
+      "name": "原木中山",
+      "kana": "ばらきなかやま",
+      "numbers": [
+        "T22"
+      ],
+      "addresses": [
+        "千葉県船橋市本中山7-7-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/baraki-nakayama/index.html"
+    },
+    {
+      "id": "hikawadai",
+      "name": "氷川台",
+      "kana": "ひかわだい",
+      "numbers": [
+        "Y05",
+        "F05"
+      ],
+      "addresses": [
+        "東京都練馬区氷川台3-38-18"
+      ],
+      "source": "https://www.tokyometro.jp/station/hikawadai/index.html"
+    },
+    {
+      "id": "higashi-ikebukuro",
+      "name": "東池袋",
+      "kana": "ひがしいけぶくろ",
+      "numbers": [
+        "Y10"
+      ],
+      "addresses": [
+        "東京都豊島区東池袋4-4-4"
+      ],
+      "source": "https://www.tokyometro.jp/station/higashi-ikebukuro/index.html"
+    },
+    {
+      "id": "higashi-ginza",
+      "name": "東銀座",
+      "kana": "ひがしぎんざ",
+      "numbers": [
+        "H10"
+      ],
+      "addresses": [
+        "東京都中央区銀座4-12-15先"
+      ],
+      "source": "https://www.tokyometro.jp/station/higashi-ginza/index.html"
+    },
+    {
+      "id": "higashi-koenji",
+      "name": "東高円寺",
+      "kana": "ひがしこうえんじ",
+      "numbers": [
+        "M04"
+      ],
+      "addresses": [
+        "東京都杉並区和田3-55-42"
+      ],
+      "source": "https://www.tokyometro.jp/station/higashi-koenji/index.html"
+    },
+    {
+      "id": "higashi-shinjuku",
+      "name": "東新宿",
+      "kana": "ひがししんじゅく",
+      "numbers": [
+        "F12"
+      ],
+      "addresses": [
+        "東京都新宿区新宿7-27-11"
+      ],
+      "source": "https://www.tokyometro.jp/station/higashi-shinjuku/index.html"
+    },
+    {
+      "id": "hibiya",
+      "name": "日比谷",
+      "kana": "ひびや",
+      "numbers": [
+        "H08",
+        "C09"
+      ],
+      "addresses": [
+        "東京都千代田区有楽町1-5-1先"
+      ],
+      "source": "https://www.tokyometro.jp/station/hibiya/index.html"
+    },
+    {
+      "id": "hiro-o",
+      "name": "広尾",
+      "kana": "ひろお",
+      "numbers": [
+        "H03"
+      ],
+      "addresses": [
+        "東京都港区南麻布5-1-25"
+      ],
+      "source": "https://www.tokyometro.jp/station/hiro-o/index.html"
+    },
+    {
+      "id": "heiwadai",
+      "name": "平和台",
+      "kana": "へいわだい",
+      "numbers": [
+        "Y04",
+        "F04"
+      ],
+      "addresses": [
+        "東京都練馬区早宮2-17-48"
+      ],
+      "source": "https://www.tokyometro.jp/station/heiwadai/index.html"
+    },
+    {
+      "id": "honancho",
+      "name": "方南町",
+      "kana": "ほうなんちょう",
+      "numbers": [
+        "Mb03"
+      ],
+      "addresses": [
+        "東京都杉並区和泉4-51-13"
+      ],
+      "source": "https://www.tokyometro.jp/station/honancho/index.html"
+    },
+    {
+      "id": "hon-komagome",
+      "name": "本駒込",
+      "kana": "ほんこまごめ",
+      "numbers": [
+        "N13"
+      ],
+      "addresses": [
+        "東京都文京区向丘2-37-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/hon-komagome/index.html"
+    },
+    {
+      "id": "hongo-sanchome",
+      "name": "本郷三丁目",
+      "kana": "ほんごうさんちょうめ",
+      "numbers": [
+        "M21"
+      ],
+      "addresses": [
+        "東京都文京区本郷2-39-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/hongo-sanchome/index.html"
+    },
+    {
+      "id": "machiya",
+      "name": "町屋",
+      "kana": "まちや",
+      "numbers": [
+        "C17"
+      ],
+      "addresses": [
+        "東京都荒川区町屋1-1-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/machiya/index.html"
+    },
+    {
+      "id": "mitsukoshimae",
+      "name": "三越前",
+      "kana": "みつこしまえ",
+      "numbers": [
+        "G12",
+        "Z09"
+      ],
+      "addresses": [
+        "東京都中央区日本橋室町1-8-1",
+        "東京都中央区日本橋室町2-2-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/mitsukoshimae/index.html"
+    },
+    {
+      "id": "minami-asagaya",
+      "name": "南阿佐ケ谷",
+      "kana": "みなみあさがや",
+      "numbers": [
+        "M02"
+      ],
+      "addresses": [
+        "東京都杉並区阿佐谷南1-15-7"
+      ],
+      "source": "https://www.tokyometro.jp/station/minami-asagaya/index.html"
+    },
+    {
+      "id": "minami-gyotoku",
+      "name": "南行徳",
+      "kana": "みなみぎょうとく",
+      "numbers": [
+        "T19"
+      ],
+      "addresses": [
+        "千葉県市川市相之川4-17-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/minami-gyotoku/index.html"
+    },
+    {
+      "id": "minami-sunamachi",
+      "name": "南砂町",
+      "kana": "みなみすなまち",
+      "numbers": [
+        "T15"
+      ],
+      "addresses": [
+        "東京都江東区新砂3-1-2"
+      ],
+      "source": "https://www.tokyometro.jp/station/minami-sunamachi/index.html"
+    },
+    {
+      "id": "minami-senju",
+      "name": "南千住",
+      "kana": "みなみせんじゅ",
+      "numbers": [
+        "H21"
+      ],
+      "addresses": [
+        "東京都荒川区南千住4-3-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/minami-senju/index.html"
+    },
+    {
+      "id": "minowa",
+      "name": "三ノ輪",
+      "kana": "みのわ",
+      "numbers": [
+        "H20"
+      ],
+      "addresses": [
+        "東京都台東区根岸5-19-6"
+      ],
+      "source": "https://www.tokyometro.jp/station/minowa/index.html"
+    },
+    {
+      "id": "myogadani",
+      "name": "茗荷谷",
+      "kana": "みょうがだに",
+      "numbers": [
+        "M23"
+      ],
+      "addresses": [
+        "東京都文京区小日向4-6-15"
+      ],
+      "source": "https://www.tokyometro.jp/station/myogadani/index.html"
+    },
+    {
+      "id": "myoden",
+      "name": "妙典",
+      "kana": "みょうでん",
+      "numbers": [
+        "T21"
+      ],
+      "addresses": [
+        "千葉県市川市富浜1-2-10"
+      ],
+      "source": "https://www.tokyometro.jp/station/myoden/index.html"
+    },
+    {
+      "id": "meiji-jingumae",
+      "name": "明治神宮前〈原宿〉",
+      "kana": "めいじじんぐうまえ〈はらじゅく〉",
+      "numbers": [
+        "C03",
+        "F15"
+      ],
+      "addresses": [
+        "東京都渋谷区神宮前1-18-22",
+        "東京都渋谷区神宮前6-30-4"
+      ],
+      "source": "https://www.tokyometro.jp/station/meiji-jingumae/index.html"
+    },
+    {
+      "id": "meguro",
+      "name": "目黒",
+      "kana": "めぐろ",
+      "numbers": [
+        "N01"
+      ],
+      "addresses": [
+        "東京都品川区上大崎4-2-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/meguro/index.html"
+    },
+    {
+      "id": "monzen-nakacho",
+      "name": "門前仲町",
+      "kana": "もんぜんなかちょう",
+      "numbers": [
+        "T12"
+      ],
+      "addresses": [
+        "東京都江東区門前仲町1-4-8"
+      ],
+      "source": "https://www.tokyometro.jp/station/monzen-nakacho/index.html"
+    },
+    {
+      "id": "yurakucho",
+      "name": "有楽町",
+      "kana": "ゆうらくちょう",
+      "numbers": [
+        "Y18"
+      ],
+      "addresses": [
+        "東京都千代田区有楽町1-11-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/yurakucho/index.html"
+    },
+    {
+      "id": "yushima",
+      "name": "湯島",
+      "kana": "ゆしま",
+      "numbers": [
+        "C13"
+      ],
+      "addresses": [
+        "東京都文京区湯島3-47-10"
+      ],
+      "source": "https://www.tokyometro.jp/station/yushima/index.html"
+    },
+    {
+      "id": "yotsuya",
+      "name": "四ツ谷",
+      "kana": "よつや",
+      "numbers": [
+        "M12",
+        "N08"
+      ],
+      "addresses": [
+        "東京都新宿区四谷1-3",
+        "東京都新宿区四谷1-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/yotsuya/index.html"
+    },
+    {
+      "id": "yotsuya-sanchome",
+      "name": "四谷三丁目",
+      "kana": "よつやさんちょうめ",
+      "numbers": [
+        "M11"
+      ],
+      "addresses": [
+        "東京都新宿区四谷3-8"
+      ],
+      "source": "https://www.tokyometro.jp/station/yotsuya-sanchome/index.html"
+    },
+    {
+      "id": "yoyogi-uehara",
+      "name": "代々木上原",
+      "kana": "よよぎうえはら",
+      "numbers": [
+        "C01"
+      ],
+      "addresses": [
+        "東京都渋谷区西原3-8-5"
+      ],
+      "source": "https://www.tokyometro.jp/station/yoyogi-uehara/index.html"
+    },
+    {
+      "id": "yoyogi-koen",
+      "name": "代々木公園",
+      "kana": "よよぎこうえん",
+      "numbers": [
+        "C02"
+      ],
+      "addresses": [
+        "東京都渋谷区富ケ谷1-3-9"
+      ],
+      "source": "https://www.tokyometro.jp/station/yoyogi-koen/index.html"
+    },
+    {
+      "id": "roppongi",
+      "name": "六本木",
+      "kana": "ろっぽんぎ",
+      "numbers": [
+        "H04"
+      ],
+      "addresses": [
+        "東京都港区六本木6-1-25"
+      ],
+      "source": "https://www.tokyometro.jp/station/roppongi/index.html"
+    },
+    {
+      "id": "roppongi-itchome",
+      "name": "六本木一丁目",
+      "kana": "ろっぽんぎいっちょうめ",
+      "numbers": [
+        "N05"
+      ],
+      "addresses": [
+        "東京都港区六本木1-4-1"
+      ],
+      "source": "https://www.tokyometro.jp/station/roppongi-itchome/index.html"
+    },
+    {
+      "id": "wakoshi",
+      "name": "和光市",
+      "kana": "わこうし",
+      "numbers": [
+        "Y01",
+        "F01"
+      ],
+      "addresses": [
+        "埼玉県和光市本町4-6"
+      ],
+      "source": "https://www.tokyometro.jp/station/wakoshi/index.html"
+    },
+    {
+      "id": "waseda",
+      "name": "早稲田",
+      "kana": "わせだ",
+      "numbers": [
+        "T04"
+      ],
+      "addresses": [
+        "東京都新宿区早稲田南町12"
+      ],
+      "source": "https://www.tokyometro.jp/station/waseda/index.html"
+    }
+  ]
+}
